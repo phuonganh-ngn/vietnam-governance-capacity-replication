@@ -1,0 +1,7 @@
+variant,ARI_vs_main
+scaler=minmax,1.0
+scaler=rank,0.558
+scaler=robust,0.829
+k-means k=5,0.928
+Gaussian mixture k=5,0.664
+Ward on 6 indicators k=5,0.541

@@ -1,0 +1,118 @@
+{
+  "validated_at": "2026-12-11T08:00:52.962548+00:00",
+  "status": "PASS",
+  "stages": [
+    {
+      "stage": "check",
+      "returncode": 0,
+      "seconds": 5.55
+    },
+    {
+      "stage": "baseline",
+      "returncode": 0,
+      "seconds": 77.56
+    },
+    {
+      "stage": "constructs",
+      "returncode": 0,
+      "seconds": 109.8
+    },
+    {
+      "stage": "validation",
+      "returncode": 0,
+      "seconds": 234.06
+    },
+    {
+      "stage": "structure",
+      "returncode": 0,
+      "seconds": 45.95
+    },
+    {
+      "stage": "pca",
+      "returncode": 0,
+      "seconds": 5.42
+    },
+    {
+      "stage": "revision",
+      "returncode": 0,
+      "seconds": 1387.34
+    },
+    {
+      "stage": "revision-extra",
+      "returncode": 0,
+      "seconds": 5.2
+    },
+    {
+      "stage": "revision-infrastructure",
+      "returncode": 0,
+      "seconds": 3.12
+    },
+    {
+      "stage": "figures",
+      "returncode": 0,
+      "seconds": 11.72
+    },
+    {
+      "stage": "verify",
+      "returncode": 0,
+      "seconds": 15.17
+    }
+  ],
+  "total_seconds": 1900.89,
+  "environment": {
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "statsmodels": "0.14.6",
+      "matplotlib": "3.10.9",
+      "seaborn": "0.13.2",
+      "openpyxl": "3.1.5",
+      "adjustText": "1.3.0",
+      "PyMuPDF": "1.28.0"
+    }
+  },
+  "primary_results": {
+    "N": 34,
+    "PC1_variance": 0.5298360449572888,
+    "PC1_SIPAS_rho": 0.7152024446142092,
+    "PC1_coefficient": 1.106013068207694,
+    "adjusted_R2": 0.5039296750976867,
+    "construct_k5_silhouette": 0.4228395959498382,
+    "profile_sizes_sorted": [
+      5,
+      5,
+      5,
+      9,
+      10
+    ]
+  },
+  "reference_comparison": {
+    "status": "PASS",
+    "compared": [
+      "revision/summary.json",
+      "revision/summary_extra.json",
+      "revision/summary_c4.json",
+      "pca/pca_eigenvalues_variance_final.csv",
+      "pca/pca_loadings_final.csv",
+      "pca/parallel_analysis_final.csv",
+      "blocker_audit/table_s2_panel_a_rerun.csv",
+      "blocker_audit/grdp_adjusted_model_rerun.csv",
+      "experiment_c/data/grdp_per_capita_official.csv",
+      "experiment_c/data/sipas_components_2025.csv",
+      "experiment_b/tables/table_B4_construct_clustering_metrics_by_k.xlsx",
+      "experiment_b/tables/table_B6_bootstrap_stability.xlsx",
+      "experiment_b/tables/table_B7_leave_one_province_out_stability.xlsx",
+      "experiment_b/tables/table_B8_province_cluster_membership.xlsx",
+      "experiment_b/tables/table_B11_overall_capacity_configuration_diagnostics.xlsx",
+      "experiment_c/tables/table_C6_sipas_overall_validation.xlsx",
+      "experiment_c/tables/table_C7_grdp_contextual_robustness.xlsx",
+      "experiment_c/tables/table_C8_sipas_component_validation.xlsx",
+      "experiment_c/tables/table_C9_capacity_satisfaction_alignment.xlsx",
+      "experiment_c/tables/table_C10_specification_robustness.xlsx"
+    ]
+  }
+}

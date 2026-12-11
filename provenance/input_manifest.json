@@ -1,0 +1,47 @@
+[
+  {
+    "path": "data/context/grdp_per_capita_official.csv",
+    "bytes": 10278,
+    "sha256": "4d0710dd0af5e61a160240a95ce6e45731db369e9b7ba89bde54f85a3654678a"
+  },
+  {
+    "path": "data/context/pii_table19_infrastructure_components.csv",
+    "bytes": 1669,
+    "sha256": "32072b12821b34d8267f3ec047cdbb2f23b68d9b7e2aea7c93aa3fbcf914f6d9"
+  },
+  {
+    "path": "data/context/sipas_components_2025.csv",
+    "bytes": 4419,
+    "sha256": "5fc15b298a56a5db4aeb7beae2cb23ea558c39db6b417197ca5959e2db2fdd12"
+  },
+  {
+    "path": "data/final/vietnam_governance_capacity_citizen_value_v3.csv",
+    "bytes": 2672,
+    "sha256": "f36e70bd95231034f6e6e3b9d41ba330648eccfb35588501ee1c6b99dd761a17"
+  },
+  {
+    "path": "data/final/vietnam_governance_capacity_citizen_value_v3.xlsx",
+    "bytes": 8495,
+    "sha256": "a1338040bdb831c5f82940c76fb4bdf272c23b3404d75c495fcc1c2bf53e0240"
+  },
+  {
+    "path": "data/final/vietnam_provincial_governance_dataset_v2.csv",
+    "bytes": 3555,
+    "sha256": "2a6713c763e1385c9cb2037498f61fbe5c3706f7315923f5c6e48056cb436f7f"
+  },
+  {
+    "path": "data/raw/1.Bao cao SIPAS 2025 FIN web light.pdf",
+    "bytes": 6746202,
+    "sha256": "cae8a8655047b8e0eab4cba83fd9e6e7b4caaa53b7dbfd71daa53bf23fb9be69"
+  },
+  {
+    "path": "data/raw/NG-TOAN-QUOC-2025_WM-1.pdf",
+    "bytes": 16418030,
+    "sha256": "f9c0beb0e7ae7afdd8078c0db11d2a26f4b56803c0fc6b1b75a1e360601d5067"
+  },
+  {
+    "path": "data/DATA_DICTIONARY.csv",
+    "bytes": 4190,
+    "sha256": "df03b0748cacce0d79ec4c18c5d57e163e6afd18634e53685ee450f34a53a21a"
+  }
+]

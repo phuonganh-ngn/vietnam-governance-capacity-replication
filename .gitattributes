@@ -1,0 +1,4 @@
+# Preserve exact file bytes so the recorded SHA-256 checks also pass after cloning.
+* -text
+*.pdf binary
+*.xlsx binary
