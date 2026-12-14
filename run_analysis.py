@@ -13,7 +13,7 @@ import time
 ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT / "outputs"
 STAGES = {
-    "check": ("src.checks",),
+    "check": ("src.data_checks",),
     "baseline": ("src.baseline",),
     "constructs": ("src.constructs",),
     "validation": ("src.validation",),
@@ -28,7 +28,7 @@ STAGES = {
         str(ROOT / "data/context/pii_table19_infrastructure_components.csv"),
     ),
     "figures": ("src.figures",),
-    "verify": ("src.checks", "--verify"),
+    "verify": ("src.data_checks", "--verify"),
 }
 
 

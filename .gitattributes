@@ -1,4 +1,6 @@
-# Preserve exact file bytes so the recorded SHA-256 checks also pass after cloning.
+# Preserve source data and original line endings across operating systems.
 * -text
 *.pdf binary
 *.xlsx binary
+# Keep the original formatting of archived API responses.
+data/raw/*.json -whitespace

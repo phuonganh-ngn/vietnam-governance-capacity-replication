@@ -39,8 +39,6 @@ RAW_DIR = ROOT / "data" / "raw"
 TABLE_DIR = OUT / "tables"
 FIGURE_DIR = OUT / "figures"
 MODEL_DIR = OUT / "models"
-PROVENANCE_DIR = OUT / "provenance"
-REPORT_DIR = OUT / "reports"
 
 V3 = ROOT / "data" / "final" / "vietnam_governance_capacity_citizen_value_v3.xlsx"
 PCA_SCORES = ROOT / "outputs" / "pca" / "province_pc_scores.csv"
@@ -182,8 +180,6 @@ def ensure_directories() -> None:
         TABLE_DIR,
         FIGURE_DIR,
         MODEL_DIR,
-        PROVENANCE_DIR,
-        REPORT_DIR,
     ):
         path.mkdir(parents=True, exist_ok=True)
 
@@ -1472,105 +1468,6 @@ def component_figure(component_results: pd.DataFrame) -> None:
     save_figure(fig, "figure_C6_sipas_component_validation")
 
 
-def write_provenance(hashes: dict[str, str]) -> None:
-    retrieval_date = datetime.now().date().isoformat()
-    grdp_text = f"""# GRDP Provenance
-
-- Institution: National Statistics Office (Cục Thống kê), Ministry of Finance of Vietnam
-- Official document: *Niên giám thống kê 2025 / Statistical Yearbook 2025*
-- Landing page: {GRDP_LANDING_URL}
-- Official PDF: {GRDP_SOURCE_URL}
-- Archived file: `{GRDP_PDF.relative_to(ROOT)}`
-- Publication date: 30 June 2026
-- Data year: 2025 estimate
-- Reference period: calendar year 2025
-- Official table: Appendix Table 43, printed pages 1229-1230, PDF pages 1230-1231
-- Unit: million current-price VND per person
-- Geography: official harmonized appendix for the 34 provincial-level units after the 2025 restructuring
-- Download date: {retrieval_date}
-- SHA256: `{sha256(GRDP_PDF)}`
-- Extraction method: deterministic text extraction from the two official national appendix pages, matched through the existing `province_id` master; six-year row series checked and the sixth value (2025) retained.
-
-No researcher aggregation from former 63-province values was performed. The yearbook itself states that its appendix converts available statistics to the new 34-unit architecture. Values are official 2025 estimates, not final audited accounts.
-"""
-    (PROVENANCE_DIR / "GRDP_PROVENANCE.md").write_text(grdp_text, encoding="utf-8")
-
-    sipas_text = f"""# SIPAS Component Provenance
-
-- Institution: Ministry of Home Affairs of Vietnam
-- Official document: *Báo cáo Chỉ số hài lòng của người dân đối với sự phục vụ của cơ quan hành chính nhà nước năm 2025 (SIPAS 2025)*
-- Official URL: {SIPAS_SOURCE_URL}
-- Archived file: `{SIPAS_PDF.relative_to(ROOT)}`
-- Publication: April 2026; attached to Decision 429/QĐ-BNV dated 14 April 2026
-- Data year: 2025
-- Geography: 34 provincial-level units
-- Source tables: official provincial appendix Tables 1-34, beginning at PDF page 107
-- Download/archive date for Experiment C: {retrieval_date}
-- SHA256: `{sha256(SIPAS_PDF)}`
-- Extraction method: deterministic heading-based extraction of the two official satisfaction domains and nine officially defined subcomponents from each province's satisfaction table. Appendix overall values were required to match locked V3 SIPAS exactly.
-
-The extracted components are secondary held-out outcomes. They were not used in PCA, feature construction, clustering, stability assessment, or governance-structure selection.
-"""
-    (PROVENANCE_DIR / "SIPAS_COMPONENTS_PROVENANCE.md").write_text(
-        sipas_text, encoding="utf-8"
-    )
-
-    papi_text = f"""# PAPI Availability Audit
-
-Status: **PAPI_2025_34_UNIT_DATA_NOT_AVAILABLE**
-
-Official locations checked on {retrieval_date}:
-
-- PAPI reports portal: {PAPI_REPORTS_URL}
-- UNDP publication portal, latest report located: {UNDP_PAPI_2024_URL}
-- PAPI data portal and official search results
-
-The latest official annual PAPI report located was PAPI 2024, based on the former 63-province architecture. No official PAPI 2025 report or documented, harmonized 34-unit 2025 provincial score table was located. The current PAPI website acknowledges the transition from 63 to 34 units, but that interface statement is not a substitute for an official 2025 score publication with documented comparability.
-
-Accordingly, Experiment C does not aggregate legacy PAPI data, does not infer post-merger scores, and does not perform PAPI external validation.
-"""
-    (PROVENANCE_DIR / "PAPI_AVAILABILITY_AUDIT.md").write_text(
-        papi_text, encoding="utf-8"
-    )
-
-    manifest = {
-        "created_at_utc": datetime.now(timezone.utc).isoformat(),
-        "locked_input_hashes": hashes,
-        "accepted_new_sources": [
-            {
-                "institution": "National Statistics Office / Ministry of Finance",
-                "document_title": "Statistical Yearbook 2025",
-                "url": GRDP_SOURCE_URL,
-                "publication_date": "2026-06-30",
-                "data_year": 2025,
-                "reference_period": "Calendar year 2025 estimate",
-                "page_table": "Appendix Table 43, printed pp. 1229-1230",
-                "download_date": retrieval_date,
-                "extraction_method": "PyMuPDF text extraction and explicit province-ID crosswalk",
-            },
-            {
-                "institution": "Ministry of Home Affairs",
-                "document_title": "SIPAS 2025 report",
-                "url": SIPAS_SOURCE_URL,
-                "publication_date": "2026-04-14",
-                "data_year": 2025,
-                "reference_period": "SIPAS 2025 survey",
-                "page_table": "Provincial appendix Tables 1-34",
-                "download_date": retrieval_date,
-                "extraction_method": "PyMuPDF heading-based component extraction; exact overall cross-check against V3",
-            },
-        ],
-        "blocked_source": {
-            "variable": "PAPI 2025",
-            "reason": "No official harmonized 34-unit 2025 provincial dataset located",
-            "latest_official_report": "PAPI 2024, former 63-unit geography",
-        },
-    }
-    (PROVENANCE_DIR / "source_manifest.json").write_text(
-        json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
-
-
 def top_alignment_cases(alignment: pd.DataFrame, positive: bool, n: int = 3) -> str:
     ordered = alignment.sort_values("alignment_residual", ascending=not positive).head(
         n
@@ -1718,7 +1615,6 @@ def main() -> None:
     specification_figure(specifications)
     component_figure(component_results)
 
-    write_provenance(hashes)
     write_environment(hashes)
     format_workbooks()
     final_qa(hashes, analysis, components, grdp)

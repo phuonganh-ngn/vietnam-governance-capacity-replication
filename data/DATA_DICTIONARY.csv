@@ -1,33 +1,59 @@
-file,column,description,role
-final/vietnam_governance_capacity_citizen_value_v3.csv,province_id,Official provincial identifier preserved as a two-character string,Identifier
-final/vietnam_governance_capacity_citizen_value_v3.csv,province_name_vi,Vietnamese province name,Identifier
-final/vietnam_governance_capacity_citizen_value_v3.csv,province_name_en,English province name,Identifier
-final/vietnam_governance_capacity_citizen_value_v3.csv,pii_hc_rd,PII Human Capital and Research and Development pillar,Enabling indicator
-final/vietnam_governance_capacity_citizen_value_v3.csv,pii_infrastructure,PII Infrastructure pillar,Enabling indicator
-final/vietnam_governance_capacity_citizen_value_v3.csv,par_institution,PAR institutional reform component,Administrative indicator
-final/vietnam_governance_capacity_citizen_value_v3.csv,par_organization,PAR organizational reform component,Administrative indicator
-final/vietnam_governance_capacity_citizen_value_v3.csv,par_civil_service,PAR civil-service reform component,Administrative indicator
-final/vietnam_governance_capacity_citizen_value_v3.csv,par_public_finance,PAR public financial reform component,Administrative indicator
-final/vietnam_governance_capacity_citizen_value_v3.csv,sipas_overall,Overall SIPAS satisfaction score,Held-out outcome
-context/grdp_per_capita_official.csv,grdp_per_capita,GRDP per person in million current VND; natural log used in contextual models,Contextual covariate
-context/sipas_components_2025.csv,sipas_policy_domain,Satisfaction with policy formulation and implementation,Secondary outcome
-context/sipas_components_2025.csv,sipas_policy_accountability,Policy accountability,Secondary outcome
-context/sipas_components_2025.csv,sipas_policy_participation,Citizen participation opportunities in policy processes,Secondary outcome
-context/sipas_components_2025.csv,sipas_policy_implementation_quality,Quality of policy implementation,Secondary outcome
-context/sipas_components_2025.csv,sipas_policy_results_impacts,Policy results and perceived effects,Secondary outcome
-context/sipas_components_2025.csv,sipas_admin_service_domain,Satisfaction with public administrative service provision,Secondary outcome
-context/sipas_components_2025.csv,sipas_service_access,Service access,Secondary outcome
-context/sipas_components_2025.csv,sipas_admin_procedures,Administrative procedures,Secondary outcome
-context/sipas_components_2025.csv,sipas_civil_servants,Civil servants handling citizen requests,Secondary outcome
-context/sipas_components_2025.csv,sipas_service_results,Administrative service results,Secondary outcome
-context/sipas_components_2025.csv,sipas_complaint_handling,Receipt and handling of citizen feedback and complaints,Secondary outcome
-final/vietnam_provincial_governance_dataset_v2.csv,idx766_transparency,Index 766 transparency score; maximum 18,Execution validation
-final/vietnam_provincial_governance_dataset_v2.csv,idx766_processing,Index 766 processing score; maximum 20,Execution validation
-final/vietnam_provincial_governance_dataset_v2.csv,idx766_digitalization,Index 766 digitalization score; maximum 22,Execution validation
-final/vietnam_provincial_governance_dataset_v2.csv,idx766_online_services,Index 766 online-service score; maximum 22,Execution validation
-context/pii_table19_infrastructure_components.csv,pillar3,Published Infrastructure pillar score used to match the 34 provincial records,Infrastructure sensitivity
-context/pii_table19_infrastructure_components.csv,i311,PII component 3.1.1 retained in the alternative pillar,Infrastructure sensitivity
-context/pii_table19_infrastructure_components.csv,i312,PII component 3.1.2 E-governance derived from PAPI; omitted in the alternative pillar,Infrastructure sensitivity
-context/pii_table19_infrastructure_components.csv,i321,PII component 3.2.1 retained in the alternative pillar,Infrastructure sensitivity
-context/pii_table19_infrastructure_components.csv,i322,PII component 3.2.2 retained in the alternative pillar,Infrastructure sensitivity
-context/pii_table19_infrastructure_components.csv,i323,PII component 3.2.3 Environmental governance derived from PAPI; omitted in the alternative pillar,Infrastructure sensitivity
+﻿file,column,description,role,dtype,unit_or_scale,missing_count,source
+final/vietnam_governance_capacity_citizen_value_v3.csv,province_id,Official provincial identifier preserved as a two-character string,Identifier,string (preserve leading zero),,0,Province identifiers
+final/vietnam_governance_capacity_citizen_value_v3.csv,province_name_vi,Vietnamese province name,Identifier,object,,0,Province identifiers
+final/vietnam_governance_capacity_citizen_value_v3.csv,province_name_en,English province name,Identifier,object,,0,Province identifiers
+final/vietnam_governance_capacity_citizen_value_v3.csv,pii_hc_rd,PII Human Capital and Research and Development pillar,Enabling indicator,float64,0-100 published score or percent,0,PII
+final/vietnam_governance_capacity_citizen_value_v3.csv,pii_infrastructure,PII Infrastructure pillar,Enabling indicator,float64,0-100 published score or percent,0,PII
+final/vietnam_governance_capacity_citizen_value_v3.csv,par_institution,PAR institutional reform component,Administrative indicator,float64,0-100 published score or percent,0,PAR
+final/vietnam_governance_capacity_citizen_value_v3.csv,par_organization,PAR organizational reform component,Administrative indicator,float64,0-100 published score or percent,0,PAR
+final/vietnam_governance_capacity_citizen_value_v3.csv,par_civil_service,PAR civil-service reform component,Administrative indicator,float64,0-100 published score or percent,0,PAR
+final/vietnam_governance_capacity_citizen_value_v3.csv,par_public_finance,PAR public financial reform component,Administrative indicator,float64,0-100 published score or percent,0,PAR
+final/vietnam_governance_capacity_citizen_value_v3.csv,sipas_overall,Overall SIPAS satisfaction score,Held-out outcome,float64,0-100 published score or percent,0,SIPAS
+final/vietnam_provincial_governance_dataset_v2.csv,province_id,Official provincial identifier preserved as a two-character string,Identifier,string (preserve leading zero),,0,Province identifiers
+final/vietnam_provincial_governance_dataset_v2.csv,province_name_vi,Vietnamese province name,Identifier,object,,0,Province identifiers
+final/vietnam_provincial_governance_dataset_v2.csv,province_name_en,English province name,Identifier,object,,0,Province identifiers
+final/vietnam_provincial_governance_dataset_v2.csv,pii_hc_rd,PII Human Capital and Research and Development pillar,Enabling indicator,float64,0-100 published score or percent,0,PII
+final/vietnam_provincial_governance_dataset_v2.csv,pii_infrastructure,PII Infrastructure pillar,Enabling indicator,float64,0-100 published score or percent,0,PII
+final/vietnam_provincial_governance_dataset_v2.csv,par_institution,PAR institutional reform component,Administrative indicator,float64,0-100 published score or percent,0,PAR
+final/vietnam_provincial_governance_dataset_v2.csv,par_organization,PAR organizational reform component,Administrative indicator,float64,0-100 published score or percent,0,PAR
+final/vietnam_provincial_governance_dataset_v2.csv,par_civil_service,PAR civil-service reform component,Administrative indicator,float64,0-100 published score or percent,0,PAR
+final/vietnam_provincial_governance_dataset_v2.csv,par_public_finance,PAR public financial reform component,Administrative indicator,float64,0-100 published score or percent,0,PAR
+final/vietnam_provincial_governance_dataset_v2.csv,idx766_transparency,Index 766 transparency score; maximum 18,Execution validation,float64,raw awarded points,0,Index 766
+final/vietnam_provincial_governance_dataset_v2.csv,idx766_processing,Index 766 processing score; maximum 20,Execution validation,float64,raw awarded points,0,Index 766
+final/vietnam_provincial_governance_dataset_v2.csv,idx766_digitalization,Index 766 digitalization score; maximum 22,Execution validation,float64,raw awarded points,0,Index 766
+final/vietnam_provincial_governance_dataset_v2.csv,idx766_online_services,Index 766 online-service score; maximum 22,Execution validation,float64,raw awarded points,0,Index 766
+final/vietnam_provincial_governance_dataset_v2.csv,sipas_overall,Overall SIPAS satisfaction score,Held-out outcome,float64,0-100 published score or percent,0,SIPAS
+context/grdp_per_capita_official.csv,province_id,Official provincial identifier preserved as a two-character string,Identifier,string (preserve leading zero),,0,Province identifiers
+context/grdp_per_capita_official.csv,province_name_vi,Vietnamese province name,Identifier,object,,0,Province identifiers
+context/grdp_per_capita_official.csv,province_name_en,English province name,Identifier,object,,0,Province identifiers
+context/grdp_per_capita_official.csv,grdp_per_capita,GRDP per person in million current VND; natural log used in contextual models,Contextual covariate,float64,million current VND per person,0,GRDP
+context/grdp_per_capita_official.csv,grdp_unit,Unit of GRDP per capita,Source metadata,object,,0,GRDP
+context/grdp_per_capita_official.csv,data_year,Nominal data year,Source metadata,int64,,0,GRDP
+context/grdp_per_capita_official.csv,reference_period,Reference period described in the official source,Source metadata,object,,0,GRDP
+context/grdp_per_capita_official.csv,source_document,Official document title,Source metadata,object,,0,GRDP
+context/grdp_per_capita_official.csv,source_url,Official source URL recorded during data assembly,Source metadata,object,,0,GRDP
+context/grdp_per_capita_official.csv,source_page_table,Official table and printed/PDF page locations,Source metadata,object,,0,GRDP
+context/pii_table19_infrastructure_components.csv,pillar3,Published Infrastructure pillar score used to match the 34 provincial records,Infrastructure sensitivity,float64,0-100 published score or percent,0,PII
+context/pii_table19_infrastructure_components.csv,g31,Published mean score of infrastructure subgroup 3.1,Infrastructure sensitivity,float64,0-100 published score or percent,0,PII
+context/pii_table19_infrastructure_components.csv,i311,PII component 3.1.1 retained in the alternative pillar,Infrastructure sensitivity,float64,0-100 published score or percent,0,PII
+context/pii_table19_infrastructure_components.csv,i312,PII component 3.1.2 E-governance derived from PAPI; omitted in the alternative pillar,Infrastructure sensitivity,float64,0-100 published score or percent,0,PII
+context/pii_table19_infrastructure_components.csv,g32,Published mean score of infrastructure subgroup 3.2,Infrastructure sensitivity,float64,0-100 published score or percent,0,PII
+context/pii_table19_infrastructure_components.csv,i321,PII component 3.2.1 retained in the alternative pillar,Infrastructure sensitivity,float64,0-100 published score or percent,0,PII
+context/pii_table19_infrastructure_components.csv,i322,PII component 3.2.2 retained in the alternative pillar,Infrastructure sensitivity,float64,0-100 published score or percent,0,PII
+context/pii_table19_infrastructure_components.csv,i323,PII component 3.2.3 Environmental governance derived from PAPI; omitted in the alternative pillar,Infrastructure sensitivity,float64,0-100 published score or percent,0,PII
+context/sipas_components_2025.csv,province_id,Official provincial identifier preserved as a two-character string,Identifier,string (preserve leading zero),,0,Province identifiers
+context/sipas_components_2025.csv,province_name_vi,Vietnamese province name,Identifier,object,,0,Province identifiers
+context/sipas_components_2025.csv,province_name_en,English province name,Identifier,object,,0,Province identifiers
+context/sipas_components_2025.csv,sipas_policy_domain,Satisfaction with policy formulation and implementation,Secondary outcome,float64,0-100 published score or percent,0,SIPAS
+context/sipas_components_2025.csv,sipas_policy_accountability,Policy accountability,Secondary outcome,float64,0-100 published score or percent,0,SIPAS
+context/sipas_components_2025.csv,sipas_policy_participation,Citizen participation opportunities in policy processes,Secondary outcome,float64,0-100 published score or percent,0,SIPAS
+context/sipas_components_2025.csv,sipas_policy_implementation_quality,Quality of policy implementation,Secondary outcome,float64,0-100 published score or percent,0,SIPAS
+context/sipas_components_2025.csv,sipas_policy_results_impacts,Policy results and perceived effects,Secondary outcome,float64,0-100 published score or percent,0,SIPAS
+context/sipas_components_2025.csv,sipas_admin_service_domain,Satisfaction with public administrative service provision,Secondary outcome,float64,0-100 published score or percent,0,SIPAS
+context/sipas_components_2025.csv,sipas_service_access,Service access,Secondary outcome,float64,0-100 published score or percent,0,SIPAS
+context/sipas_components_2025.csv,sipas_admin_procedures,Administrative procedures,Secondary outcome,float64,0-100 published score or percent,0,SIPAS
+context/sipas_components_2025.csv,sipas_civil_servants,Civil servants handling citizen requests,Secondary outcome,float64,0-100 published score or percent,0,SIPAS
+context/sipas_components_2025.csv,sipas_service_results,Administrative service results,Secondary outcome,float64,0-100 published score or percent,0,SIPAS
+context/sipas_components_2025.csv,sipas_complaint_handling,Receipt and handling of citizen feedback and complaints,Secondary outcome,float64,0-100 published score or percent,0,SIPAS
+context/sipas_components_2025.csv,sipas_overall,Overall SIPAS satisfaction score,Held-out outcome,float64,0-100 published score or percent,0,SIPAS
+context/sipas_components_2025.csv,source_pdf_pages,PDF pages containing the province's SIPAS appendix table,Source metadata,object,,0,SIPAS

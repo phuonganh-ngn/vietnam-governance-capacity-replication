@@ -1,0 +1,38 @@
+{
+  "source_url": "https://vpcp.dichvucong.gov.vn/p/home/dvc-index-tinhthanhpho-tonghop.html",
+  "endpoint": "https://vpcp.dichvucong.gov.vn/jsp/rest.jsp",
+  "http_method": "POST",
+  "request_encoding": "application/x-www-form-urlencoded",
+  "request_form_field": "params",
+  "request_parameters": {
+    "type": "ref",
+    "p_nam": "2025",
+    "p_6thang": 0,
+    "p_tinh_id": "0",
+    "pageIndex": 1,
+    "pageSize": 1000,
+    "p_loaidonvi": 1,
+    "loaichitieu": 0,
+    "service": "report_tinh_766_service",
+    "p_thang": "12",
+    "p_quy": 0
+  },
+  "reference_period": "2025-12",
+  "retrieval_timestamp_utc": "2026-08-24T13:56:21+00:00",
+  "dashboard_get_status_code": 200,
+  "status_code": 200,
+  "response_content_type": "application/json;charset=UTF-8",
+  "response_byte_length": 9688,
+  "required_headers": {
+    "Referer": "https://vpcp.dichvucong.gov.vn/p/home/dvc-index-tinhthanhpho-tonghop.html",
+    "Origin": "https://vpcp.dichvucong.gov.vn",
+    "X-Requested-With": "XMLHttpRequest",
+    "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8"
+  },
+  "session_cookie_observed_after_dashboard_get": true,
+  "no_cookie_test_status_code": 200,
+  "no_cookie_test_province_rows": 34,
+  "session_cookies_required": false,
+  "province_rows_returned": 34,
+  "notes": "Official dashboard JavaScript filter766() sends this payload through ApiService.executeQueryAsync(). ApiService wraps the JSON payload in the form field 'params' and posts it to /jsp/rest.jsp. p_tinh_id=0 is the dashboard's national/all-province selection."
+}
