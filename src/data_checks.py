@@ -5,7 +5,9 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+import re
 
+import fitz
 import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr
@@ -145,6 +147,10 @@ def check_inputs() -> dict:
     for row in sources.itertuples():
         if not row.url.startswith("https://") or not row.location_or_snapshot:
             raise ValueError(f"Incomplete source citation: {row.source}")
+        if int(row.nominal_edition) != 2025 or not row.underlying_reference_period:
+            raise ValueError(
+                f"Missing distinction between edition and data period: {row.source}"
+            )
         for name in row.archived_file.split(";"):
             if name.strip() and not (DATA / name.strip()).is_file():
                 raise FileNotFoundError(f"Missing archived source: {name.strip()}")
@@ -170,6 +176,56 @@ def check_inputs() -> dict:
     )
     if not isinstance(snapshot, list) or len(snapshot) != 34:
         raise ValueError("Index 766 snapshot must contain 34 provincial rows")
+    periods = pd.read_csv(DATA / "PII_COMPONENT_YEARS.csv")
+    expected_codes = {
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.2.1",
+        "2.2.2",
+        "2.2.3",
+        "2.2.4",
+        "3.1.1",
+        "3.1.2",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3",
+    }
+    if len(periods) != 12 or set(periods.component_code) != expected_codes:
+        raise ValueError(
+            "Reference periods must cover all 12 components of the selected PII pillars"
+        )
+    with fitz.open(DATA / "raw/Bao-cao-PII-2025_22.10.2025.pdf") as document:
+        text = document[27].get_text(clip=fitz.Rect(40, 245, 296, 565))
+    anchors = list(re.finditer(r"(?m)^(\d\.\d\.\d)\.\s*", text))
+    for index, anchor in enumerate(anchors):
+        code = anchor.group(1)
+        if code not in expected_codes:
+            continue
+        segment = text[
+            anchor.end() : (
+                anchors[index + 1].start() if index + 1 < len(anchors) else len(text)
+            )
+        ]
+        found = re.search(r"20\d{2}(?:\s*[-–]\s*20\d{2})?", segment)
+        if found is None:
+            raise ValueError(f"Cannot locate the source year for PII component {code}")
+        years = [int(value) for value in re.findall(r"20\d{2}", found.group())]
+        row = periods.loc[periods.component_code == code].iloc[0]
+        if (row.year_start, row.year_end) != (years[0], years[-1]):
+            raise ValueError(f"PII source period differs from Table 2: {code}")
+    with fitz.open(DATA / "raw/2.Bao cao SIPAS 2025 tom tat FIN.pdf") as document:
+        summary_scores = [
+            float(value.replace(",", "."))
+            for value in re.findall(
+                r"(?m)^\s*(\d{2}[.,]\d{2})%\s*$", document[10].get_text()
+            )
+        ]
+    if len(summary_scores) != 34:
+        raise ValueError("SIPAS summary ranking must contain 34 provincial scores")
+    np.testing.assert_allclose(
+        sorted(summary_scores), sorted(frame.sipas_overall), atol=1e-12
+    )
     result = primary_results(frame)
     print(json.dumps(result, indent=2))
     print(

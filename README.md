@@ -28,9 +28,10 @@ On macOS/Linux, use `.venv/bin/python` instead of `.venv\Scripts\python`.
 | `requirements.txt` | Pinned Python dependencies |
 | `data/final/` | Primary analysis data and Index 766 indicators |
 | `data/context/` | SIPAS components, GRDP and infrastructure components |
-| `data/raw/` | Four official source PDFs and archived Index 766 response/request |
+| `data/raw/` | Six official source PDFs and archived Index 766 response/request |
 | `data/SOURCES.csv` | Institutions, URLs, archived files and extraction locations |
 | `data/DATA_DICTIONARY.csv` | Variable descriptions, units and source identifiers |
+| `data/PII_COMPONENT_YEARS.csv` | Actual reference periods and providers for all 12 components of the selected PII pillars |
 | `data/README.md` | Data construction and joining instructions |
 
 ## Analysis stages
@@ -52,5 +53,7 @@ Run a single stage with `python run_analysis.py --stage NAME`. Individual stages
 | `verify` | Generated-table coverage, PCA, revision reconstruction and extracted data | Analysis stages above |
 
 The revision stages read packaged context CSVs. Validation also re-extracts GRDP and SIPAS components from the included PDFs. All stages run offline after installing dependencies. Original seeds and resampling counts are preserved.
+
+The 2025 edition label does not mean that every input was observed in 2025. The selected PII pillars incorporate 2021–2023, 2023, 2024 and school-year 2024–2025 data. The data documentation distinguishes these periods from the nominal edition and traces each selected component to the archived source table.
 
 The final manuscript treats the five profiles as descriptive summaries of a continuous distribution. Interpret the original clustering diagnostics together with the revision analyses. Structural-audit and revision models use HC3 standard errors with t-reference intervals; original validation tables retain normal-reference intervals.
