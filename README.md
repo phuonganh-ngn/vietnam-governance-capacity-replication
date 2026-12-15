@@ -1,6 +1,6 @@
 # Governance capacity and citizen satisfaction in Vietnam
 
-Replication code and data for **Beyond a General Capacity Gradient: Subnational Governance Configurations and Citizen Satisfaction in Vietnam** (revised manuscript, 9 December 2026).
+Replication code and data for **Beyond a General Capacity Gradient: Subnational Governance Configurations and Citizen Satisfaction in Vietnam**.
 
 The study covers 34 provincial-level units using six PII/PAR capacity indicators, overall SIPAS and 11 satisfaction domains/components, official GRDP per capita, and Index 766 service-execution indicators.
 
