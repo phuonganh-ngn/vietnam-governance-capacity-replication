@@ -1,0 +1,35 @@
+﻿province_id,province_name_vi,province_name_en,pii_hc_rd,pii_infrastructure,par_institution,par_organization,par_civil_service,par_public_finance
+01,Thành phố Hà Nội,Ha Noi,85.27,60.85,95.69,92.9,94.51,94.94
+04,Tỉnh Cao Bằng,Cao Bang,25.56,14.91,86.05,82.73,76.8,90.35
+08,Tỉnh Tuyên Quang,Tuyen Quang,13.27,47.93,95.34,90.01,89.29,87.03
+11,Tỉnh Điện Biên,Dien Bien,41.94,34.45,91.61,87.67,91.23,81.77
+12,Tỉnh Lai Châu,Lai Chau,30.7,36.24,91.75,85.51,85.17,81.46
+14,Tỉnh Sơn La,Son La,16.89,43.84,94.5,89.26,91.82,86.84
+15,Tỉnh Lào Cai,Lao Cai,33.63,52.04,93.06,89.67,89.68,92.8
+19,Tỉnh Thái Nguyên,Thai Nguyen,43.12,48.63,94.85,92.54,92.31,93.8
+20,Tỉnh Lạng Sơn,Lang Son,25.97,40.52,92.04,84.44,85.4,88.32
+22,Tỉnh Quảng Ninh,Quang Ninh,51.0,80.47,92.93,93.16,90.53,92.74
+24,Tỉnh Bắc Ninh,Bac Ninh,39.99,62.3,91.47,91.47,90.29,93.52
+25,Tỉnh Phú Thọ,Phu Tho,43.72,47.28,93.3,90.96,91.1,91.13
+31,Thành phố Hải Phòng,Hai Phong,45.46,62.07,98.24,95.37,96.33,98.94
+33,Tỉnh Hưng Yên,Hung Yen,31.5,51.63,92.55,91.01,89.35,91.69
+37,Tỉnh Ninh Bình,Ninh Binh,34.37,54.61,91.69,93.08,92.17,93.36
+38,Tỉnh Thanh Hóa,Thanh Hoa,39.13,60.67,81.23,88.77,83.27,93.37
+40,Tỉnh Nghệ An,Nghe An,49.22,44.25,90.93,88.15,82.74,92.34
+42,Tỉnh Hà Tĩnh,Ha Tinh,42.65,52.82,94.73,89.99,92.44,93.74
+44,Tỉnh Quảng Trị,Quang Tri,33.29,41.06,84.28,88.28,89.48,89.83
+46,Thành phố Huế,Hue,64.15,53.3,94.62,91.33,92.18,93.77
+48,Thành phố Đà Nẵng,Da Nang,55.86,63.59,91.65,91.21,84.34,90.02
+51,Tỉnh Quảng Ngãi,Quang Ngai,23.54,32.65,88.0,87.23,83.02,86.95
+52,Tỉnh Gia Lai,Gia Lai,29.44,50.13,92.78,90.2,86.59,88.26
+56,Tỉnh Khánh Hòa,Khanh Hoa,38.15,62.75,85.37,91.03,90.97,93.25
+66,Tỉnh Đắk Lắk,Dak Lak,27.17,46.69,91.36,89.38,88.68,85.44
+68,Tỉnh Lâm Đồng,Lam Dong,23.07,48.08,94.67,92.22,92.22,88.94
+75,Tỉnh Đồng Nai,Dong Nai,22.05,65.04,95.02,93.1,91.2,95.93
+79,Thành phố Hồ Chí Minh,Ho Chi Minh City,57.82,87.36,91.44,91.41,88.71,91.25
+80,Tỉnh Tây Ninh,Tay Ninh,20.95,69.75,95.95,92.2,88.9,90.97
+82,Tỉnh Đồng Tháp,Dong Thap,22.14,45.87,91.84,89.05,89.37,89.16
+86,Tỉnh Vĩnh Long,Vinh Long,25.17,42.58,92.81,89.04,87.02,86.18
+91,Tỉnh An Giang,An Giang,20.56,36.21,91.35,86.5,88.98,67.44
+92,Thành phố Cần Thơ,Can Tho,39.39,60.02,93.43,90.05,83.66,90.31
+96,Tỉnh Cà Mau,Ca Mau,19.5,44.2,93.18,89.85,86.67,86.27

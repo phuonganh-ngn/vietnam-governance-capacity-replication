@@ -19,12 +19,15 @@ On macOS/Linux, use `.venv/bin/python` instead of `.venv\Scripts\python`.
 
 `--stage check` validates the data, source documents and main numerical results. The default command runs every analysis at its original resampling counts and writes results to `outputs/`. A full run took approximately 32 minutes on the original computer, mostly in the revision bootstrap.
 
+The generated tables are already included in [outputs/](outputs/README.md) and can be downloaded without running the code. [manuscript_tables.xlsx](outputs/manuscript_tables/manuscript_tables.xlsx) contains Tables 1–5 and Supplementary Tables S1–S7; individual CSVs and supporting numerical outputs are included alongside it.
+
 ## Contents
 
 | Path | Contents |
 | --- | --- |
 | `src/` | Analysis modules and data checks |
 | `run_analysis.py` | Ordered runner and execution logs |
+| `outputs/` | Downloadable manuscript tables, numerical analysis outputs and figures |
 | `requirements.txt` | Pinned Python dependencies |
 | `data/final/` | Primary analysis data and Index 766 indicators |
 | `data/context/` | SIPAS components, GRDP and infrastructure components |
@@ -51,6 +54,7 @@ Run a single stage with `python run_analysis.py --stage NAME`. Individual stages
 | `revision-infrastructure` | Infrastructure without the two PAPI-derived components | None |
 | `figures` | Main manuscript Figures 2–4 | `constructs`, `validation` |
 | `verify` | Generated-table coverage, PCA, revision reconstruction and extracted data | Analysis stages above |
+| `tables` | Export manuscript presentation tables to CSV and Excel | Included table-only LaTeX source |
 
 The revision stages read packaged context CSVs. Validation also re-extracts GRDP and SIPAS components from the included PDFs. All stages run offline after installing dependencies. Original seeds and resampling counts are preserved.
 

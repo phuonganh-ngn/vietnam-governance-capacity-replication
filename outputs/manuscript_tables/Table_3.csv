@@ -1,0 +1,5 @@
+﻿Representation,k,Silhouette,CH,DB,Stability and interpretation
+"Six indicators, Ward",2,0.238,13.91,1.374,Only admissible solution; gap one-SE selects k=2; K-means/K-medoids ARI=0.668; LOO min/median =0.094/0.659
+"Six indicators, Ward",3,0.256,11.10,1.130,"Slightly higher silhouette, but inadmissible because sizes are 14/3/17"
+"Six indicators, fuzzy",2,Sensitivity summary,,,FPC =0.651; entropy =0.527; membership--PC1 ρ=0.817
+"E_i,A_i, Ward",5,0.423,34.96,0.690,Selected by the rank-sum rule; K-means ARI=0.928; K-medoids ARI=0.854; median LOO ARI=0.895; weakest-cluster median Jaccard =0.750

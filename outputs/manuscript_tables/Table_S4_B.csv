@@ -1,0 +1,5 @@
+﻿Term or analysis,Coefficient,HC3 SE,t,df,95% CI,p
+GRDP-adjusted PC1,1.112,0.305,3.642,31,"[0.489,1.734]",<0.001
+ln(GRDPpc),-0.037,1.604,-0.023,31,"[-3.308,3.235]",0.982
+Adjusted-model fit: R^2=0.519; adjusted R^2=0.488; n=34.,,,,,,
+Leave-one-province-out sensitivity: Spearman ρ=0.689--0.777; PC1 coefficient =0.944--1.184; adjusted R^2=0.430--0.592; all HC3 p<0.001.,,,,,,

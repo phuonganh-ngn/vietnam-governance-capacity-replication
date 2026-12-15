@@ -4,3 +4,5 @@
 *.xlsx binary
 # Keep the original formatting of archived API responses.
 data/raw/*.json -whitespace
+# Plotting-library SVG output retains its generated formatting.
+outputs/**/*.svg -whitespace

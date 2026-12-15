@@ -1,0 +1,8 @@
+﻿Diagnostic,Estimate,Interpretation
+PC1 variance explained,52.98%,Positive loadings on all six indicators
+PC2 variance explained,20.20%,Exploratory secondary contrast
+PC1--PC2 cumulative variance,73.18%,Two-component descriptive coverage
+Parallel analysis,PC1 retained only,95th-percentile random-eigenvalue criterion
+E_i--A_i association,r=0.584; ρ=0.561,Related but non-equivalent constructs
+Enabling block,r=0.452; ρ=0.461; Spearman--Brown =0.623; first within-block component =72.60%,Moderate two-item coherence
+Administrative block,α=0.704; first within-block component =60.74%,Moderate internal coherence with retained heterogeneity

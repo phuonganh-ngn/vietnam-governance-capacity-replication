@@ -1,0 +1,5 @@
+﻿Representation,Spearman ρ,Raw p,Coefficient,HC3 SE,t-reference 95% CI,HC3 p,Adjusted R^2
+PC1,0.715,0.0000020,1.106,0.243,"[0.612,1.600]",0.000071,0.504
+Six-indicator mean,0.722,0.0000015,2.732,0.616,"[1.477,3.987]",0.000102,0.498
+Governance Enabling Conditions (E_i),0.535,0.001108,1.564,0.489,"[0.567,2.561]",0.003125,0.213
+Administrative Capacity (A_i),0.691,0.0000062,2.598,0.525,"[1.530,3.667]",0.000023,0.520

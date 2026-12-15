@@ -1,0 +1,7 @@
+variable_label,variable_name,PC1_component_coefficient,PC2_component_coefficient,PC1_correlation_loading,PC2_correlation_loading
+Human Capital and R&D,pii_hc_rd,0.322177158025,-0.466600722553,0.583073911347,-0.521366152150
+Infrastructure,pii_infrastructure,0.449740361396,-0.221703088818,0.813936882483,-0.247724619251
+Institutional Reform,par_institution,0.315546425227,0.610631545318,0.571073658657,0.682302027785
+Organizational Reform,par_organization,0.526296700322,0.086144713362,0.952487995943,0.096255611195
+Civil-Service Reform,par_civil_service,0.419988702311,0.411550829812,0.760092543119,0.459854994178
+Public Financial Reform,par_public_finance,0.375482639899,-0.428328874611,0.679545790370,-0.478602296175

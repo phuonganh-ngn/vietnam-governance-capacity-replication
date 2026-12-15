@@ -1,0 +1,357 @@
+\begin{table}[htbp]
+\centering
+\caption{Measurement architecture}
+\label{tab:measurement}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{L{0.25\textwidth}L{0.27\textwidth}L{0.17\textwidth}L{0.18\textwidth}}
+\toprule
+Dimension & Indicator & Source & Role \\
+\midrule
+Enabling conditions & Human Capital and R\&D & PII 2025 & Discovery \\
+Enabling conditions & Infrastructure & PII 2025 & Discovery \\
+Administrative capacity & Institutional Reform & PAR Index 2025 & Discovery \\
+Administrative capacity & Organizational Reform & PAR Index 2025 & Discovery \\
+Administrative capacity & Civil-Service Reform & PAR Index 2025 & Discovery \\
+Administrative capacity & Public Financial Reform & PAR Index 2025 & Discovery \\
+Citizen evaluation & SIPAS overall & SIPAS 2025 & Assessment \\
+Economic context & GRDP per capita & National Statistics Office & Robustness \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Capacity representation and construct diagnostics}
+\label{tab:representation}
+\small
+\begin{tabular}{L{0.34\textwidth}L{0.20\textwidth}L{0.34\textwidth}}
+\toprule
+Diagnostic & Estimate & Interpretation \\
+\midrule
+PC1 variance explained & 52.98\% & Positive loadings on all six indicators \\
+PC2 variance explained & 20.20\% & Exploratory secondary contrast \\
+PC1--PC2 cumulative variance & 73.18\% & Two-component descriptive coverage \\
+Parallel analysis & PC1 retained only & 95th-percentile random-eigenvalue criterion \\
+$E_i$--$A_i$ association & $r=0.584$; $\rho=0.561$ & Related but non-equivalent constructs \\
+Enabling block & $r=0.452$; $\rho=0.461$; Spearman--Brown $=0.623$; first within-block component $=72.60\%$ & Moderate two-item coherence \\
+Administrative block & $\alpha=0.704$; first within-block component $=60.74\%$ & Moderate internal coherence with retained heterogeneity \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Structural evidence across representations}
+\label{tab:structure}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{0.23\textwidth}ccccL{0.29\textwidth}}
+\toprule
+Representation & $k$ & Silhouette & CH & DB & Stability and interpretation \\
+\midrule
+Six indicators, Ward & 2 & 0.238 & 13.91 & 1.374 & Only admissible solution; gap one-SE selects $k=2$; K-means/K-medoids $ARI=0.668$; LOO min/median $=0.094/0.659$ \\
+Six indicators, Ward & 3 & 0.256 & 11.10 & 1.130 & Slightly higher silhouette, but inadmissible because sizes are 14/3/17 \\
+Six indicators, fuzzy & 2 & \multicolumn{3}{c}{Sensitivity summary} & FPC $=0.651$; entropy $=0.527$; membership--PC1 $\rho=0.817$ \\
+$E_i,A_i$, Ward & 5 & 0.423 & 34.96 & 0.690 & Selected by the rank-sum rule; K-means $ARI=0.928$; K-medoids $ARI=0.854$; median LOO $ARI=0.895$; weakest-cluster median Jaccard $=0.750$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Primary capacity--satisfaction associations and economic robustness}
+\label{tab:alignment}
+\small
+\begin{tabular}{L{0.34\textwidth}L{0.25\textwidth}L{0.30\textwidth}}
+\toprule
+Analysis & Estimate & Uncertainty or fit \\
+\midrule
+PC1--SIPAS correlation & $\rho=0.715$; $n=34$ & $p<0.001$ \\
+SIPAS on PC1 & $\widehat{\beta}=1.106$ SIPAS points per PC1 unit & HC3 SE $=0.243$; $t$-reference 95\% CI $[0.612,1.600]$; adjusted $R^2=0.504$ \\
+Five-profile omnibus comparison & $H=17.777$; $\varepsilon^2=0.475$ & Asymptotic $p=0.00136$; permutation $p=0.0001$ \\
+GRDP-adjusted PC1 & $\widehat{\beta}=1.112$ & HC3 SE $=0.305$; $t(31)=3.642$; 95\% CI $[0.489,1.734]$; $p<0.001$ \\
+Logged GRDP per capita & $\widehat{\beta}=-0.037$ & HC3 SE $=1.604$; $t(31)=-0.023$; 95\% CI $[-3.308,3.235]$; $p=0.982$ \\
+GRDP-adjusted model fit & $R^2=0.519$; adjusted $R^2=0.488$ & $n=34$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Incremental value of composition beyond the general gradient}
+\label{tab:incremental}
+\small
+\begin{tabular}{L{0.27\textwidth}L{0.43\textwidth}cc}
+\toprule
+Model of SIPAS & Estimate, 95\% CI or test & Adj.\ $R^2$ & AIC \\
+\midrule
+M0: PC1 & PC1: $1.106$ $[0.612,1.600]$ & 0.504 & 144.1 \\
+M1: PC1 $+$ $B_i$ & $B_i$: $-0.590$ $[-1.447,0.267]$ & 0.515 & 144.2 \\
+M2: PC1 $+$ profile indicators & Profiles: $F(4,28)=0.44$, $p=0.778$ & 0.467 & 150.0 \\
+M3: $E_i$ $+$ $A_i$ & $E_i$: $0.291$ $[-0.591,1.173]$; $A_i$: $2.411$ $[1.146,3.676]$ & 0.511 & 144.5 \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.4em}
+\begin{minipage}{0.95\textwidth}
+\footnotesize\textit{Note:} $n=34$; HC3 standard errors with $t$-reference intervals. Analyses specified after peer review.
+\end{minipage}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Measurement, overlap, geography, and reference-period audit}
+\label{tab:s1}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{L{0.14\linewidth}L{0.13\linewidth}L{0.18\linewidth}L{0.13\linewidth}L{0.10\linewidth}L{0.12\linewidth}L{0.14\linewidth}}
+\toprule
+Source and nominal edition & Included analytical measure(s) & Underlying reference period & Published geography & Value used & Source locator & Role and overlap control \\
+\midrule
+Provincial Innovation Index 2025 & Human Capital and R\&D pillar; Infrastructure pillar & Varies by component, from 2020 to school year 2024--2025; 39 of 52 indicators use 2023 or 2024 data & Scores published directly for 34 provincial-level units & Pillar scores, not ranks & Full 34-unit pillar tables 18--19 on printed pp.~39--40; component years and sources in Table 2, p.~24 & Contextual enabling resources used in structure discovery; Infrastructure includes PAPI-derived e-government and environmental-governance components, but does not include SIPAS \\
+Public Administration Reform Index 2025 & Institutional Reform; Organizational Reform; Civil-Service Reform; Public Financial Reform & 2025 administrative-reform assessment cycle & Component results released for 34 provincial-level units & Component scores, not ranks & Official provincial results slide deck, pp.~5--38 (one provincial-level unit per page) & Administrative-capacity proxies used in structure discovery; SIPAS is not included in the four selected components \\
+Satisfaction Index of Public Administrative Services 2025 & Provincial overall SIPAS & 2025 survey and reporting cycle & Results released for 34 provincial-level units & Overall percentage score & Official summary report, p.~4 (34-unit overall ranking) & Citizen-side assessment only; excluded from standardization, PCA, clustering, and profile naming \\
+\emph{Statistical Yearbook of Viet Nam 2025} & GRDP per capita & Preliminary 2025 value at current prices & Values reported for the current 34-unit provincial system & GRDP per capita, not rank & Appendix Table 43, pp.~1229--1230 & Economic-context robustness only; excluded from capacity and profile construction \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.5em}
+\begin{minipage}{0.95\linewidth}
+\scriptsize\textit{Note:} The nominal edition year is not assumed to be the observation year of every underlying component. This distinction is especially important for PII, whose 2025 pillar scores combine component data from several reference periods. The PAPI-derived Infrastructure components create limited overlap at the level of citizen-perception measurement even though SIPAS itself is excluded from capacity construction. The analysis uses the official 34-unit scores and values as published and does not aggregate observations from the former 63-unit geography.
+\end{minipage}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Full structural validation across analytical representations}
+\label{tab:s2structure}
+\scriptsize
+\setlength{\tabcolsep}{5pt}
+\textit{Panel A: Six original standardized indicators}\\[0.4em]
+\resizebox{0.99\linewidth}{!}{%
+\begin{tabular}{c l r r r r c r r r r r r}
+\toprule
+$k$ & Sizes & Sil. & CH & DB & Gap (SE) & Adm. & KM ARI & KMed ARI & LOO min & LOO med. & Jaccard min & Jaccard med. \\
+\midrule
+2 & 17/17 & 0.238 & 13.91 & 1.374 & 0.897 (0.071) & Yes & 0.668 & 0.668 & 0.094 & 0.659 & 0.769 & 0.769 \\
+3 & 14/3/17 & 0.256 & 11.10 & 1.130 & 0.893 (0.075) & No & 0.651 & 0.670 & 0.052 & 0.717 & 0.250 & 0.714 \\
+4 & 6/3/8/17 & 0.187 & 10.93 & 1.102 & 0.934 (0.078) & No & 0.324 & 0.401 & 0.326 & 0.787 & 0.500 & 0.536 \\
+5 & 6/3/8/13/4 & 0.179 & 10.65 & 1.250 & 0.957 (0.083) & No & 0.424 & 0.301 & 0.426 & 0.838 & 0.500 & 0.615 \\
+\bottomrule
+\end{tabular}
+}
+
+\vspace{1em}
+\textit{Panel B: Governance Enabling Conditions and Administrative Capacity, $(E_i,A_i)$}\\[0.4em]
+\begin{tabular}{c L{0.09\linewidth} r r r r r r r r r r r}
+\toprule
+$k$ & Group sizes & Sil. & CH & DB & Gap (SE) & KM ARI & KMed ARI & LOO 5th pct. & LOO med. & Jaccard weakest & Jaccard med. & Rank sum \\
+\midrule
+2 & 14/20 & 0.400 & 30.19 & 0.853 & 0.630 (0.130) & 0.772 & 0.772 & -0.013 & 0.879 & 0.833 & 0.845 & 17 \\
+3 & 14/15/5 & 0.378 & 29.16 & 0.902 & 0.517 (0.151) & 0.726 & 0.671 & 0.362 & 0.890 & 0.696 & 0.750 & 26 \\
+4 & 5/9/15/5 & 0.350 & 28.87 & 0.852 & 0.390 (0.151) & 0.664 & 0.664 & 0.456 & 0.837 & 0.667 & 0.667 & 33 \\
+5 & 5/9/5/10/5 & 0.423 & 34.96 & 0.690 & 0.479 (0.155) & 0.928 & 0.854 & 0.733 & 0.895 & 0.750 & 0.800 & 13 \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.5em}
+\begin{minipage}{0.97\linewidth}
+\scriptsize\textit{Note:} Ward clustering uses squared Euclidean distance. CH denotes the Cali\'nski--Harabasz index; DB denotes Davies--Bouldin; KM and KMed denote K-means and K-medoids; ARI denotes adjusted Rand index; LOO denotes leave-one-province-out. Panel A uses 2,000 uniform-reference samples, 1,000 bootstrap resamples, and seed 20260826; ``Adm.'' denotes at least five units in every group. Panel B is the pre-SIPAS construct-space analysis as originally run (500 reference samples, 1,000 bootstrap resamples, seed 2026). ``Jaccard weakest'' is the median bootstrap Jaccard coefficient of the least stable cluster. The rank sum is the equal-weight sum of ranks over silhouette, CH, DB, gap, KM ARI, KMed ARI, weakest-cluster Jaccard, median LOO ARI, and the largest-to-smallest size ratio. In Panel A both the rank-sum rule and the one-standard-error gap rule select $k=2$; in Panel B the rank-sum rule selects $k=5$ and the gap rule $k=2$. Solutions with $k=6$ to $8$ in Panel B (silhouettes 0.426, 0.411, and 0.363) each isolate a single province. Re-standardizing $E_i$ and $A_i$ to unit variance reproduces the five-group partition exactly (ARI $=1.00$; silhouette 0.424).
+\end{minipage}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Profile-level SIPAS results}
+\label{tab:s3profiles}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\textit{Panel A: Descriptive statistics}\\[0.4em]
+\begin{tabular}{L{0.29\linewidth}c r r r r L{0.17\linewidth}}
+\toprule
+Profile & $n$ & Mean & Median & SD & IQR & Bootstrap 95\% CI \\
+\midrule
+P1: Broad-Based Capacity-Constrained & 5 & 79.77 & 78.87 & 1.77 & 2.38 & $[78.46,81.24]$ \\
+P2: Lower-Capacity Administrative-Leaning & 9 & 82.29 & 83.27 & 1.59 & 1.87 & $[81.25,83.20]$ \\
+P3: Enabling-Leaning / Near-Average Capacity & 5 & 83.16 & 84.05 & 2.14 & 0.87 & $[81.25,84.37]$ \\
+P4: Higher-Capacity Administrative-Leaning & 10 & 83.49 & 83.82 & 2.19 & 2.17 & $[82.15,84.75]$ \\
+P5: Broad-Based Higher Capacity & 5 & 86.60 & 84.76 & 3.02 & 3.89 & $[84.47,89.21]$ \\
+\bottomrule
+\end{tabular}
+
+\vspace{1em}
+\textit{Panel B: Dunn pairwise comparisons}\\[0.4em]
+\begin{tabular}{cc L{0.20\linewidth} r r r}
+\toprule
+Profile 1 & Profile 2 & Direction & $z$ & Raw $p$ & Holm-adjusted $p$ \\
+\midrule
+P1 & P2 & P1 lower & -1.464 & 0.1431 & 0.5985 \\
+P1 & P3 & P1 lower & -2.350 & 0.0188 & 0.1315 \\
+P1 & P4 & P1 lower & -2.713 & 0.00666 & 0.0533 \\
+P1 & P5 & P1 lower & -3.906 & 0.000094 & 0.00094 \\
+P2 & P3 & P2 lower & -1.200 & 0.2300 & 0.5985 \\
+P2 & P4 & P2 lower & -1.457 & 0.1451 & 0.5985 \\
+P2 & P5 & P2 lower & -2.965 & 0.00303 & 0.0273 \\
+P3 & P4 & Equal mean ranks & 0.000 & 1.0000 & 1.0000 \\
+P3 & P5 & P3 lower & -1.556 & 0.1197 & 0.5985 \\
+P4 & P5 & P4 lower & -1.797 & 0.0724 & 0.4343 \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.5em}
+\begin{minipage}{0.93\linewidth}
+\footnotesize\textit{Note:} The omnibus result is $H=17.777$, $\varepsilon^2=0.475$, asymptotic $p=0.00136$, and label-permutation $p=0.0001$. Confidence intervals are percentile intervals from 20,000 within-profile bootstrap resamples using seed 20260826. Omnibus evidence and effect size are primary; pairwise comparisons are secondary because profile sizes range from five to ten units.
+\end{minipage}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Capacity--satisfaction robustness}
+\label{tab:s4robustness}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\textit{Panel A: Alternative bivariate capacity representations}\\[0.4em]
+\begin{tabular}{L{0.25\linewidth} r r r r L{0.18\linewidth} r r}
+\toprule
+Representation & Spearman $\rho$ & Raw $p$ & Coefficient & HC3 SE & $t$-reference 95\% CI & HC3 $p$ & Adjusted $R^2$ \\
+\midrule
+PC1 & 0.715 & 0.0000020 & 1.106 & 0.243 & $[0.612,1.600]$ & 0.000071 & 0.504 \\
+Six-indicator mean & 0.722 & 0.0000015 & 2.732 & 0.616 & $[1.477,3.987]$ & 0.000102 & 0.498 \\
+Governance Enabling Conditions ($E_i$) & 0.535 & 0.001108 & 1.564 & 0.489 & $[0.567,2.561]$ & 0.003125 & 0.213 \\
+Administrative Capacity ($A_i$) & 0.691 & 0.0000062 & 2.598 & 0.525 & $[1.530,3.667]$ & 0.000023 & 0.520 \\
+\bottomrule
+\end{tabular}
+
+\vspace{1em}
+\textit{Panel B: Economic and influence sensitivity}\\[0.4em]
+\begin{tabular}{L{0.27\linewidth} r r r r L{0.18\linewidth} r}
+\toprule
+Term or analysis & Coefficient & HC3 SE & $t$ & df & 95\% CI & $p$ \\
+\midrule
+GRDP-adjusted PC1 & 1.112 & 0.305 & 3.642 & 31 & $[0.489,1.734]$ & $<0.001$ \\
+$\ln(GRDPpc)$ & -0.037 & 1.604 & -0.023 & 31 & $[-3.308,3.235]$ & 0.982 \\
+\multicolumn{7}{l}{Adjusted-model fit: $R^2=0.519$; adjusted $R^2=0.488$; $n=34$.} \\
+\multicolumn{7}{l}{Leave-one-province-out sensitivity: Spearman $\rho=0.689$--$0.777$; PC1 coefficient $=0.944$--$1.184$; adjusted $R^2=0.430$--$0.592$; all HC3 $p<0.001$.} \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.5em}
+\begin{minipage}{0.94\linewidth}
+\footnotesize\textit{Note:} Each Panel A row is a separate model with $n=34$. The six-indicator mean is $(2E_i+4A_i)/6$, preserving equal weight for each original indicator. Coefficients are not directly comparable across differently scaled representations. Panel A HC3 confidence intervals and $p$-values use a Student-$t$ reference with 32 residual degrees of freedom; the two-predictor GRDP model in Panel B uses 31 residual degrees of freedom. The GRDP model is a limited contextual robustness check rather than comprehensive confounding control. Results for the SIPAS domain and criterion scores are summarized in Supplementary Table~\ref{tab:s6sensitivity}.
+\end{minipage}
+\end{table}
+
+\begin{longtable}{L{0.20\linewidth}r r r r C{0.06\linewidth}r r r}
+\caption{Province-level analytical results}\label{tab:s5province}\\
+\toprule
+Provincial-level unit & $E_i$ & $A_i$ & $B_i$ & PC1 & Profile & SIPAS & Residual & Cook's $D$ \\
+\midrule
+\endfirsthead
+\multicolumn{9}{c}{\tablename\ \thetable\ continued}\\
+\toprule
+Provincial-level unit & $E_i$ & $A_i$ & $B_i$ & PC1 & Profile & SIPAS & Residual & Cook's $D$ \\
+\midrule
+\endhead
+\midrule
+\multicolumn{9}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Ha Noi & 1.997 & 1.155 & 0.842 & 3.282 & P5 & 84.44 & -2.224 & 0.110 \\
+Cao Bang & -1.663 & -1.863 & 0.200 & -4.656 & P1 & 78.87 & 0.985 & 0.049 \\
+Tuyen Quang & -0.873 & 0.152 & -1.025 & -0.413 & P2 & 83.44 & 0.862 & 0.003 \\
+Dien Bien & -0.407 & -0.461 & 0.054 & -1.206 & P2 & 83.31 & 1.610 & 0.016 \\
+Lai Chau & -0.717 & -1.060 & 0.343 & -2.486 & P1 & 77.92 & -2.365 & 0.076 \\
+Son La & -0.901 & 0.173 & -1.074 & -0.437 & P2 & 83.40 & 0.849 & 0.003 \\
+Lao Cai & -0.045 & 0.247 & -0.292 & 0.326 & P4 & 84.41 & 1.015 & 0.004 \\
+Thai Nguyen & 0.148 & 0.866 & -0.718 & 1.512 & P4 & 84.64 & -0.067 & 0.000 \\
+Lang Son & -0.719 & -0.808 & 0.089 & -2.133 & P1 & 78.80 & -1.875 & 0.038 \\
+Quang Ninh & 1.568 & 0.623 & 0.945 & 2.406 & P5 & 88.33 & 2.635 & 0.089 \\
+Bac Ninh & 0.540 & 0.377 & 0.163 & 1.131 & P4 & 79.08 & -5.205 & 0.159 \\
+Phu Tho & 0.119 & 0.402 & -0.283 & 0.705 & P4 & 82.69 & -1.124 & 0.006 \\
+Hai Phong & 0.714 & 1.878 & -1.164 & 3.671 & P5 & 91.12 & 4.025 & 0.456 \\
+Hung Yen & -0.130 & 0.266 & -0.396 & 0.377 & P4 & 85.10 & 1.649 & 0.012 \\
+Ninh Binh & 0.074 & 0.660 & -0.586 & 1.294 & P4 & 83.33 & -1.136 & 0.008 \\
+Thanh Hoa & 0.453 & -1.079 & 1.532 & -1.185 & P3 & 79.40 & -2.324 & 0.033 \\
+Nghe An & 0.192 & -0.519 & 0.711 & -0.874 & P3 & 84.33 & 2.262 & 0.026 \\
+Ha Tinh & 0.284 & 0.619 & -0.335 & 1.125 & P4 & 81.83 & -2.449 & 0.035 \\
+Quang Tri & -0.455 & -0.671 & 0.216 & -1.349 & P2 & 79.27 & -2.272 & 0.034 \\
+Hue & 1.019 & 0.724 & 0.295 & 1.836 & P5 & 84.76 & -0.305 & 0.001 \\
+Da Nang & 1.116 & -0.179 & 1.295 & 0.593 & P3 & 83.46 & -0.230 & 0.000 \\
+Quang Ngai & -1.086 & -1.050 & -0.036 & -2.603 & P1 & 82.08 & 1.925 & 0.054 \\
+Gia Lai & -0.254 & -0.131 & -0.123 & -0.395 & P2 & 84.02 & 1.423 & 0.009 \\
+Khanh Hoa & 0.495 & -0.075 & 0.570 & 0.516 & P3 & 84.57 & 0.965 & 0.004 \\
+Dak Lak & -0.454 & -0.309 & -0.145 & -0.822 & P2 & 81.53 & -0.595 & 0.002 \\
+Lam Dong & -0.541 & 0.591 & -1.132 & 0.634 & P4 & 84.31 & 0.574 & 0.002 \\
+Dong Nai & 0.042 & 0.959 & -0.917 & 1.753 & P4 & 87.16 & 2.187 & 0.041 \\
+Ho Chi Minh City & 2.046 & 0.162 & 1.884 & 1.990 & P5 & 84.36 & -0.875 & 0.008 \\
+Tay Ninh & 0.177 & 0.563 & -0.386 & 1.193 & P4 & 82.32 & -2.034 & 0.025 \\
+Dong Thap & -0.652 & -0.089 & -0.563 & -0.645 & P2 & 80.64 & -1.681 & 0.013 \\
+Vinh Long & -0.670 & -0.309 & -0.361 & -1.062 & P2 & 81.75 & -0.110 & 0.000 \\
+An Giang & -1.056 & -1.400 & 0.344 & -3.107 & P1 & 81.18 & 1.582 & 0.050 \\
+Can Tho & 0.438 & -0.192 & 0.630 & -0.002 & P3 & 84.05 & 1.018 & 0.004 \\
+Ca Mau & -0.801 & -0.223 & -0.578 & -0.966 & P2 & 83.27 & 1.304 & 0.009 \\
+\end{longtable}
+
+\begin{table}[H]
+\centering
+\caption{Sensitivity of the level, composition, and profile results}
+\label{tab:s6sensitivity}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{0.27\textwidth}L{0.23\textwidth}L{0.25\textwidth}L{0.17\textwidth}}
+\toprule
+Specification & PC1 coefficient & $B_i$ added to PC1 & Profile ARI with main partition \\
+\midrule
+Main specification & $1.106$ $[0.612,1.600]$ & $-0.590$ $[-1.447,0.267]$ & 1.00 \\
+Infrastructure without PAPI-derived indicators & $1.134$ $[0.636,1.632]$ & $-0.496$ $[-1.188,0.197]$ & 0.79 \\
+Each indicator omitted in turn & $1.083$ to $1.227$ & $-0.292$ to $-0.960$ & 0.32 to 0.92 \\
+1,000 random weightings within blocks & --- & Median $-0.456$; negative in all draws & Median 0.47 \\
+Alternative scaling or algorithm & --- & --- & Min--max 1.00; robust 0.83; rank 0.56; K-means 0.93; Gaussian mixture 0.66 \\
+Logged GRDP per capita added & $1.112$ $[0.489,1.734]$ & $-0.720$ $[-1.715,0.275]$ & --- \\
+Merged-unit indicator added & $1.088$; merged: $0.440$ $[-1.189,2.070]$ & $-0.558$ & --- \\
+Index 766 score added & $1.086$ $[0.610,1.562]$ & $-0.615$ $[-1.567,0.336]$ & --- \\
+Eleven SIPAS domain and criterion scores & $0.903$ to $1.219$ & $-0.369$ to $-0.723$ & --- \\
+Leave-one-province-out & $0.944$ to $1.184$ & $-0.789$ to $-0.341$ & --- \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.5em}
+\begin{minipage}{0.96\textwidth}
+\footnotesize\textit{Note:} OLS models of SIPAS, $n=34$, HC3 standard errors, $t$-reference 95\% CIs in brackets. The PC1 coefficient is from the model without $B_i$; the $B_i$ coefficient is from the same model with $B_i$ added. Constructs, PC1, $B_i$, and the five-group partition are rebuilt for each specification. The Index 766 score (mean of the transparency, processing, digitalization, and online-service components, each as a share of its maximum) correlates $\rho=0.476$ with $A_i$ and $0.263$ with $E_i$. The observed five-group silhouette (0.423) lies below the 95th percentile (0.458) of 1,000 samples from a single bivariate normal distribution ($p=0.20$). Re-selection of $k$ in 500 bootstrap samples: $k=5$ in 41\%, $k=2$ in 30\%, $k=3$ in 16\%, $k=4$ in 13\%. The merged-unit indicator codes 23 merged units and the 11 units left unchanged by Resolution No.~202/2025/QH15, Article~1(24) \citep{nationalassembly2025}. Analyses added during revision; seed 2026.
+\end{minipage}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Matched pairs of provinces at similar capacity levels with opposite balances}
+\label{tab:s7pairs}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{L{0.33\textwidth}rrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{PC1} & \multicolumn{2}{c}{$B_i$} & \multicolumn{2}{c}{SIPAS} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Enabling-leaning -- administrative-leaning & En. & Adm. & En. & Adm. & En. & Adm. & Diff. \\
+\midrule
+Ho Chi Minh City -- Dong Nai & 1.99 & 1.75 & 1.88 & $-0.92$ & 84.36 & 87.16 & $-2.80$ \\
+Da Nang -- Lam Dong & 0.59 & 0.63 & 1.30 & $-1.13$ & 83.46 & 84.31 & $-0.85$ \\
+Thanh Hoa -- Ca Mau & $-1.19$ & $-0.97$ & 1.53 & $-0.58$ & 79.40 & 83.27 & $-3.87$ \\
+Ha Noi -- Hai Phong & 3.28 & 3.67 & 0.84 & $-1.16$ & 84.44 & 91.12 & $-6.68$ \\
+Nghe An -- Son La & $-0.87$ & $-0.44$ & 0.71 & $-1.07$ & 84.33 & 83.40 & $0.93$ \\
+Can Tho -- Tuyen Quang & 0.00 & $-0.41$ & 0.63 & $-1.02$ & 84.05 & 83.44 & $0.61$ \\
+Hue -- Thai Nguyen & 1.84 & 1.51 & 0.29 & $-0.72$ & 84.76 & 84.64 & $0.12$ \\
+Khanh Hoa -- Hung Yen & 0.52 & 0.38 & 0.57 & $-0.40$ & 84.57 & 85.10 & $-0.53$ \\
+Bac Ninh -- Ninh Binh & 1.13 & 1.29 & 0.16 & $-0.59$ & 79.08 & 83.33 & $-4.25$ \\
+Quang Tri -- Vinh Long & $-1.35$ & $-1.06$ & 0.22 & $-0.36$ & 79.27 & 81.75 & $-2.48$ \\
+Lai Chau -- Quang Ngai & $-2.49$ & $-2.60$ & 0.34 & $-0.04$ & 77.92 & 82.08 & $-4.16$ \\
+Dien Bien -- Dak Lak & $-1.21$ & $-0.82$ & 0.05 & $-0.15$ & 83.31 & 81.53 & $1.78$ \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.5em}
+\begin{minipage}{0.96\textwidth}
+\footnotesize\textit{Note:} Pairs have opposite signs of $B_i$ and differ by less than 0.25 SD on PC1, formed greedily from the largest balance contrast. ``Diff.'' is SIPAS of the enabling-leaning member minus that of the administrative-leaning member (mean $-1.85$; negative in eight of twelve pairs).
+\end{minipage}
+\end{table}

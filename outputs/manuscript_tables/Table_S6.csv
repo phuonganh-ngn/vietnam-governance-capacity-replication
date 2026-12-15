@@ -1,0 +1,11 @@
+﻿Specification,PC1 coefficient,B_i added to PC1,Profile ARI with main partition
+Main specification,"1.106 [0.612,1.600]","-0.590 [-1.447,0.267]",1.00
+Infrastructure without PAPI-derived indicators,"1.134 [0.636,1.632]","-0.496 [-1.188,0.197]",0.79
+Each indicator omitted in turn,1.083 to 1.227,-0.292 to -0.960,0.32 to 0.92
+"1,000 random weightings within blocks",---,Median -0.456; negative in all draws,Median 0.47
+Alternative scaling or algorithm,---,---,Min--max 1.00; robust 0.83; rank 0.56; K-means 0.93; Gaussian mixture 0.66
+Logged GRDP per capita added,"1.112 [0.489,1.734]","-0.720 [-1.715,0.275]",---
+Merged-unit indicator added,"1.088; merged: 0.440 [-1.189,2.070]",-0.558,---
+Index 766 score added,"1.086 [0.610,1.562]","-0.615 [-1.567,0.336]",---
+Eleven SIPAS domain and criterion scores,0.903 to 1.219,-0.369 to -0.723,---
+Leave-one-province-out,0.944 to 1.184,-0.789 to -0.341,---

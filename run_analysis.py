@@ -29,6 +29,7 @@ STAGES = {
     ),
     "figures": ("src.figures",),
     "verify": ("src.data_checks", "--verify"),
+    "tables": ("src.export_tables",),
 }
 
 

@@ -1,0 +1,7 @@
+﻿Analysis,Estimate,Uncertainty or fit
+PC1--SIPAS correlation,ρ=0.715; n=34,p<0.001
+SIPAS on PC1,β=1.106 SIPAS points per PC1 unit,"HC3 SE =0.243; t-reference 95% CI [0.612,1.600]; adjusted R^2=0.504"
+Five-profile omnibus comparison,H=17.777; ε^2=0.475,Asymptotic p=0.00136; permutation p=0.0001
+GRDP-adjusted PC1,β=1.112,"HC3 SE =0.305; t(31)=3.642; 95% CI [0.489,1.734]; p<0.001"
+Logged GRDP per capita,β=-0.037,"HC3 SE =1.604; t(31)=-0.023; 95% CI [-3.308,3.235]; p=0.982"
+GRDP-adjusted model fit,R^2=0.519; adjusted R^2=0.488,n=34

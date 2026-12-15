@@ -1,0 +1,180 @@
+{
+  "reproduction": {
+    "pc1_var": 0.5298360449572888,
+    "profile_sizes": [
+      5,
+      9,
+      5,
+      10,
+      5
+    ],
+    "silhouette_k5": 0.42283959594983817
+  },
+  "A1": {
+    "B_boot_CI": [
+      -1.353,
+      0.286
+    ],
+    "dAdjR2_M1_minus_M0": 0.011204134205499372,
+    "dAdjR2_boot_CI": [
+      -0.02,
+      0.101
+    ],
+    "profiles_joint_F": 0.44112640307039896,
+    "profiles_joint_p": 0.7778045013785613,
+    "E_minus_A_in_M4": -2.1200117624423687,
+    "E_minus_A_p": 0.02453140015389462
+  },
+  "A2": {
+    "eta2_raw_SIPAS": 0.4867345360267194,
+    "eta2_resid": 0.05924335015661335,
+    "perm_p": 0.764,
+    "KW_H_resid": 1.120448179271719,
+    "KW_p_resid": 0.8910144521578036
+  },
+  "A3": {
+    "n_pairs": 12,
+    "caliper_PC1": 0.44574490110261855,
+    "mean_SIPAS_diff_e_minus_a": -1.8483333333333338,
+    "n_admin_higher": 8,
+    "wilcoxon_p_resid": 0.04248046875
+  },
+  "A4": {
+    "min_BH_p": 0.3050214108346707,
+    "n_neg_B": 11
+  },
+  "B1": {
+    "selected_k_2to5_min3": 5,
+    "selected_k_2to8_min3": 5,
+    "selected_k_2to5_min5": 5,
+    "selected_k_2to8_min5": 5
+  },
+  "B2": {
+    "selected_k_freq_rule2to5": {
+      "2": 0.296,
+      "3": 0.164,
+      "4": 0.134,
+      "5": 0.406
+    },
+    "fixed_k5_ARI_median": 0.700590886312596,
+    "fixed_k5_ARI_IQR": [
+      0.583,
+      0.843
+    ]
+  },
+  "B3_crosstab_k2_x_k5": {
+    "Broad-based constrained": {
+      "0": 5,
+      "1": 0
+    },
+    "Broad-based higher": {
+      "0": 0,
+      "1": 5
+    },
+    "Enabling-leaning": {
+      "0": 0,
+      "1": 5
+    },
+    "Higher-cap admin-leaning": {
+      "0": 0,
+      "1": 10
+    },
+    "Lower-cap admin-leaning": {
+      "0": 9,
+      "1": 0
+    }
+  },
+  "B4_GMM_BIC_best_k": 1,
+  "B4_GMM_BIC": [
+    167.79,
+    172.86,
+    172.12,
+    189.04,
+    197.11,
+    186.03
+  ],
+  "B5": {
+    "obs_sil_k5": 0.42283959594983817,
+    "null_mean": 0.3889464042944237,
+    "null_95pct": 0.458356692090393,
+    "p": 0.197
+  },
+  "B5_six_k2": {
+    "obs": 0.23820067612345727,
+    "null_95pct": 0.3807611592284321,
+    "p": 0.865
+  },
+  "C2_random_weights": {
+    "B_coef_2.5_50_97.5": [
+      -0.76,
+      -0.456,
+      -0.221
+    ],
+    "share_B_negative": 1.0,
+    "ARI_median_IQR": [
+      0.469,
+      0.366,
+      0.618
+    ]
+  },
+  "D1": {
+    "merged_coef": 0.44043117648608643,
+    "merged_CI": [
+      -1.189,
+      2.07
+    ],
+    "PC1_coef_with_merged": 1.0883746426332905,
+    "B_coef_with_merged": -0.55753174701508,
+    "B_p_with_merged": 0.1815450864641065,
+    "profile_by_merged": {
+      "0": {
+        "Broad-based constrained": 3,
+        "Broad-based higher": 3,
+        "Enabling-leaning": 2,
+        "Higher-cap admin-leaning": 1,
+        "Lower-cap admin-leaning": 2
+      },
+      "1": {
+        "Broad-based constrained": 2,
+        "Broad-based higher": 2,
+        "Enabling-leaning": 3,
+        "Higher-cap admin-leaning": 9,
+        "Lower-cap admin-leaning": 7
+      }
+    },
+    "chi2_p": 0.17574592858937532
+  },
+  "B6_restandardized": {
+    "ARI_k5_vs_main": 1.0,
+    "k2_sizes_main": [
+      14,
+      20
+    ],
+    "k2_sizes_restandardized": [
+      29,
+      5
+    ],
+    "sil_k5_restandardized": 0.42382532024177255
+  },
+  "A0_descriptives": {
+    "rho_B_PC1": [
+      -0.13002291825821238,
+      0.46360779059249335
+    ],
+    "rho_E_SIPAS": 0.5352177234530175,
+    "rho_A_SIPAS": 0.6907563025210083,
+    "rho_B_SIPAS": [
+      -0.12482811306340717,
+      0.48180645281405743
+    ],
+    "partial_R2_B": 0.053129972388420765
+  },
+  "A0_grdp_model": {
+    "PC1": [
+      1.1116757246391749,
+      0.4891891542169575,
+      1.7341622950613922
+    ],
+    "adjR2": 0.4879390645570718
+  }
+}

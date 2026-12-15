@@ -1,5 +1,9 @@
 .venv/
 __pycache__/
 *.py[cod]
-outputs/
+outputs/logs/
+outputs/**/__pycache__/
+outputs/**/*.pkl
+outputs/**/*.npy
+outputs/**/source_manifest.json
 .pytest_cache/
